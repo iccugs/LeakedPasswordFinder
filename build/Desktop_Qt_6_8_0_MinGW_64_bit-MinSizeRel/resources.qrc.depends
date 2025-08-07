@@ -1,0 +1,20 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/background.jpg</file>
+        <file>images/open.png</file>
+        <file>images/save.png</file>
+        <file>images/exit.png</file>
+        <file>images/about.png</file>
+        <file>images/copy.png</file>
+        <file>images/instructions.png</file>
+        <file>images/delete.png</file>
+        <file>images/paste.png</file>
+        <file>images/find.png</file>
+        <file>images/insert.png</file>
+        <file>images/undo.png</file>
+        <file>images/redo.png</file>
+        <file>images/cut.png</file>
+        <file>images/empty.png</file>
+        <file>images/app.ico</file>
+    </qresource>
+</RCC>
