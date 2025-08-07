@@ -52,3 +52,49 @@ compile_commands.json
 *creator.user*
 
 *_qmlcache.qrc
+
+# Build directories
+build/
+cmake-build-*/
+Build/
+out/
+
+# IDE directories
+.vscode/
+.idea/
+*.code-workspace
+
+# Operating System
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows specific
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.idb
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+
+# Qt specific
+*.qrc.depends
+*_autogen/
+
+# Clang-related
+.qtc_clangd/
+.cache/
+
+# Ninja build files
+.ninja*
+build.ninja
